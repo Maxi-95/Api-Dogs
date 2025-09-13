@@ -1,0 +1,36 @@
+.barraDeNavegador{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    
+    padding-left: 100px;
+    padding-right: 100px;
+    height: 70px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    background-color: rgb(236, 236, 236);
+}
+
+.caja_botones{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+   
+    height: 50px;
+    width: 700px;
+    
+}
+
+.botonInicio{
+   border: none;
+   
+}
+.botonForm{
+    border: none;
+    
+}
+.boton{
+    border: none;
+    color: rgb(0, 0, 0);
+    background-color: rgb(236, 236, 236);
+    padding-top: 5px;
+}

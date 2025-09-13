@@ -1,0 +1,11 @@
+export const GET_BY_DETALLE = "GET_BY_DETALLE";
+export const GET_BY_NOMBRE = "GET_BY_NOMBRE";
+export const FETCH_DOGS_REQUEST = "FETCH_DOGS_REQUEST";
+export const FETCH_DOGS_SUCCESS = "FETCH_DOGS_SUCCESS";
+export const FETCH_DOGS_FAILURE = "FETCH_DOGS_FAILURE";
+// export const GET_TIPOS = "GET_TIPOS";
+// export const FILTER_TIPOS = "FILTER_TIPOS";
+export const ORDER_NOMBRE = "ORDER_NOMBRE";
+export const ORDER_ATAQUE = "ORDER_ATAQUE";
+// export const GET_CREADOS = "GET_CREADOS";
+// export const CREATE_POKE = "CREATE_POKE";

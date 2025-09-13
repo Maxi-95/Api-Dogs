@@ -1,0 +1,68 @@
+.figura{
+    position: absolute;
+    background-image: url("../../img/food1.png");
+    background-repeat: no-repeat;
+    background-size: 55%;
+    height: 969px;
+    width: 1920px;
+    background-position:110% 0%;
+   
+}
+
+.alumno{
+    position: absolute;
+    width: 308px;
+    height: 24px;
+    left: 192px;
+    top: 190px;
+    
+    
+    font-style: normal;
+    font-weight: 400;
+    font-size: 42px;
+    line-height: 51px;
+    
+    color: #000000;
+}
+.nombre{
+    position: absolute;
+    width: 799px;
+    height: 178px;
+    left: 190px;
+    top: 225px;
+    
+    
+    font-style: normal;
+    font-weight: 400;
+    font-size: 70px;
+    line-height: 84px;
+    
+    color: #000000;
+}
+.texto{
+    position: absolute;
+    width: 541px;
+    height: 383px;
+    left: 192px;
+    top: 337px;
+    
+    
+    font-style: normal;
+    font-weight: 400;
+    font-size: 30px;
+    line-height: 36px;
+    
+    color: #6B6B6B;
+}
+.boton{
+    position: absolute;
+    width: 224px;
+    height: 74px;
+    left: 192px;
+    top: 535px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #FFA800;
+    border-radius: 100px;
+}
